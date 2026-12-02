@@ -39,7 +39,9 @@ jobs:
           SUBNET_OCID: ${{ secrets.SUBNET_OCID }}
           SSH_PUBLIC_KEY: ${{ secrets.SSH_PUBLIC_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_EMAIL: ${{ secrets.NTFY_EMAIL }}
           GH_TOKEN: ${{ github.token }}
         run: |
           sed -i 's/\r$//' launch.sh
           bash launch.sh
+          
